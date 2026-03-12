@@ -1,0 +1,11 @@
+with open('file_path/file', mode='r') as file:
+      data = file.read()
+
+
+//import pandas as pd
+
+df = pd.read_csv('file_path/file_name')
+
+// you can simply copy and paste the url
+
+
